@@ -1379,10 +1379,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@gip-recia/ui-webcomponents@npm:^1.20.0":
-  version: 1.20.0
-  resolution: "@gip-recia/ui-webcomponents@npm:1.20.0"
-  checksum: 10/8ffbc6e2f892f437a0c39e640a34a801109fe34d28eb4bff32e32070b45eca0853fe26e2e3d7435ae8d24682ede27bb6b7b5748f7b7b649e89d66a9ed93da6dd
+"@gip-recia/ui-webcomponents@npm:^1.21.0":
+  version: 1.21.0
+  resolution: "@gip-recia/ui-webcomponents@npm:1.21.0"
+  checksum: 10/1c3ac1a3a2dae743520a7726bfb5604d3c7e8ea2cf0585d5dee69bc0d717742309760be9e5737d6e975429cb538a7fa37da126bcd8835b5e55f181c0f017c837
   languageName: node
   linkType: hard
 
@@ -8009,7 +8009,7 @@ __metadata:
     "@fortawesome/vue-fontawesome": "npm:^3.3.3"
     "@gip-recia/js-tree": "npm:^0.0.18"
     "@gip-recia/ui": "npm:^1.1.0"
-    "@gip-recia/ui-webcomponents": "npm:^1.20.0"
+    "@gip-recia/ui-webcomponents": "npm:^1.21.0"
     "@intlify/unplugin-vue-i18n": "npm:^11.2.8"
     "@juggle/resize-observer": "npm:^3.4.0"
     "@pinia/testing": "npm:^2.0.2"
