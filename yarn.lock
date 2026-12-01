@@ -3024,9 +3024,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vue/test-utils@npm:^2.5.1":
-  version: 2.5.1
-  resolution: "@vue/test-utils@npm:2.5.1"
+"@vue/test-utils@npm:^2.6.0":
+  version: 2.6.0
+  resolution: "@vue/test-utils@npm:2.6.0"
   dependencies:
     js-beautify: "npm:^2.0.0"
     vue-component-type-helpers: "npm:^3.0.0"
@@ -3037,7 +3037,7 @@ __metadata:
   peerDependenciesMeta:
     "@vue/server-renderer":
       optional: true
-  checksum: 10/342f623ba66a4807c09d5a5580f1971d94902e33c2b416f8fe99ee398db7d4c8b19cc694dac8bb84139a9ef63c8c6ed5f07f3103e166f31aba88e4581a60bbf1
+  checksum: 10/5c193fb2b53bd032748c7066306f5957f63941923f08e4e47feafb3cecbba1cbbc70358c8555443a398dcf14141ac884835eed94c63a7f1f277283e51eeaa07d
   languageName: node
   linkType: hard
 
@@ -8069,7 +8069,7 @@ __metadata:
     "@vitejs/plugin-vue": "npm:^6.0.11"
     "@vue/compiler-dom": "npm:^3.5.44"
     "@vue/devtools-api": "npm:^8.2.1"
-    "@vue/test-utils": "npm:^2.5.1"
+    "@vue/test-utils": "npm:^2.6.0"
     "@vue/tsconfig": "npm:^0.9.1"
     "@vueform/multiselect": "npm:^2.6.11"
     "@vueuse/core": "npm:^15.1.0"
