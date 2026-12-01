@@ -40,7 +40,7 @@
     "@juggle/resize-observer": "^3.4.0",
     "@pinia/testing": "^2.0.2",
     "@playwright/test": "^1.65.1",
-    "@tsconfig/node24": "^24.0.5",
+    "@tsconfig/node24": "^24.0.6",
     "@types/jsdom": "^30",
     "@types/lodash-es": "^4",
     "@types/node": "^24",
