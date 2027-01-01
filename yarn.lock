@@ -2209,12 +2209,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:^24":
-  version: 24.19.4
-  resolution: "@types/node@npm:24.19.4"
+"@types/node@npm:^25":
+  version: 25.9.13
+  resolution: "@types/node@npm:25.9.13"
   dependencies:
     undici-types: "npm:>=7.24.0 <7.24.7"
-  checksum: 10/90981db59db96ea77cddcbd044de244e17f5c063e32ee303d396ae0af48c8e69a4004711b337f611ad9f47937b59fa5efe3130c94a7d9d3f58b5193f4889b66f
+  checksum: 10/6ae7c90064ec88b0e780e36b42cb9a1aa1821ef8887e1ed28335c9c71278a0e0680d116eb0b7463e9a4d90b0b0ab5c249688a9940f613cdf7a2bed39c3d30ab4
   languageName: node
   linkType: hard
 
@@ -8011,7 +8011,7 @@ __metadata:
     "@tsconfig/node24": "npm:^24.0.6"
     "@types/jsdom": "npm:^30"
     "@types/lodash-es": "npm:^4"
-    "@types/node": "npm:^24"
+    "@types/node": "npm:^25"
     "@types/xml2js": "npm:^0"
     "@typescript/native": "npm:typescript@^7.0.2"
     "@vitejs/plugin-vue": "npm:^6.0.11"
