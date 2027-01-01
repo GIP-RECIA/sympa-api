@@ -1857,14 +1857,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@pinia/testing@npm:^2.0.2":
-  version: 2.0.2
-  resolution: "@pinia/testing@npm:2.0.2"
+"@pinia/testing@npm:^2.0.3":
+  version: 2.0.3
+  resolution: "@pinia/testing@npm:2.0.3"
   dependencies:
-    nostics: "npm:^1.2.0"
+    nostics: "npm:^1.4.0"
   peerDependencies:
-    pinia: ">=4.1.0"
-  checksum: 10/f2b7578a334f0835e8a19162b931898cdc9231da364e1ac23aa55db106772e48006397e5ba012640502aedad1ec2ca0df302908db2e22dd716464cd15e023887
+    pinia: ">=4.1.1"
+  checksum: 10/0b1bfcd527002e14e5252c86c1392ff6bbd8e4087170632aaa715c70a42d3d9c18fc9a1de200732f8ae6985436b5926c77e928c8c57661ce0e7af4d68ef0de9a
   languageName: node
   linkType: hard
 
@@ -6935,7 +6935,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"nostics@npm:^1.2.0, nostics@npm:^1.3.0":
+"nostics@npm:^1.2.0, nostics@npm:^1.3.0, nostics@npm:^1.4.0":
   version: 1.4.0
   resolution: "nostics@npm:1.4.0"
   checksum: 10/f17e00dd20ec28b221613fd3259b5d3fb4ee132083b9ae5786dc0379beb51739469251b6f9af0334351c4e0e3dcc6e5ad64e3b71eaf3c8dae25d899842c5bdbd
@@ -8006,7 +8006,7 @@ __metadata:
     "@gip-recia/ui-webcomponents": "npm:^1.21.0"
     "@intlify/unplugin-vue-i18n": "npm:^11.2.8"
     "@juggle/resize-observer": "npm:^3.4.0"
-    "@pinia/testing": "npm:^2.0.2"
+    "@pinia/testing": "npm:^2.0.3"
     "@playwright/test": "npm:^1.65.1"
     "@tsconfig/node24": "npm:^24.0.6"
     "@types/jsdom": "npm:^30"
