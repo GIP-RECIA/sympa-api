@@ -2821,7 +2821,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vue/compiler-dom@npm:3.5.46, @vue/compiler-dom@npm:^3.2.45, @vue/compiler-dom@npm:^3.3.4, @vue/compiler-dom@npm:^3.5.0":
+"@vue/compiler-dom@npm:3.5.46":
   version: 3.5.46
   resolution: "@vue/compiler-dom@npm:3.5.46"
   dependencies:
@@ -2831,7 +2831,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vue/compiler-dom@npm:^3.5.48":
+"@vue/compiler-dom@npm:^3.2.45, @vue/compiler-dom@npm:^3.3.4, @vue/compiler-dom@npm:^3.5.0, @vue/compiler-dom@npm:^3.5.48":
   version: 3.5.48
   resolution: "@vue/compiler-dom@npm:3.5.48"
   dependencies:
@@ -2972,14 +2972,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vue/shared@npm:3.5.46, @vue/shared@npm:^3.5.0, @vue/shared@npm:^3.5.18":
+"@vue/shared@npm:3.5.46":
   version: 3.5.46
   resolution: "@vue/shared@npm:3.5.46"
   checksum: 10/0573a52f4e71e904fd08b15908259a192b7ae3b042237104370e9f0d9cf8def9cd5e68278c4e6bd2210dd842bf812c39968ab6110985459248d45cf7f1c216f9
   languageName: node
   linkType: hard
 
-"@vue/shared@npm:3.5.48":
+"@vue/shared@npm:3.5.48, @vue/shared@npm:^3.5.0, @vue/shared@npm:^3.5.18":
   version: 3.5.48
   resolution: "@vue/shared@npm:3.5.48"
   checksum: 10/600e1ade7191ee487b551357167b6c8924716fed7232aebf2beb6867b7816d10618825cebbb8df2b865955ff5de2e85e79ee967817204011a630bbec26f4aa34
